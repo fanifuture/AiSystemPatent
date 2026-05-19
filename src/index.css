@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-eipa-green: #16a34a;
+  --color-eipa-yellow: #eab308;
+  --color-eipa-red: #dc2626;
+  --color-deep-navy: #0f172a;
+  --color-emerald: #10b981;
+}
